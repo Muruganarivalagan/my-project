@@ -1,0 +1,291 @@
+.float_left{
+    float: left;
+}
+.width95{
+    width: 95%;
+}
+.margin0_auto{
+    margin: 0 auto;
+}
+.float_right{
+    float: right;
+}
+.width60{
+    width: 60%;
+}
+.width70{
+    width: 70%;
+}
+.width30{
+    width: 30%;
+}
+.width40{
+    width: 40%;
+}
+.width20{
+    width: 20%;
+}
+.width50{
+    width: 50%;
+}
+.menu{
+    display: inline;
+}
+.border_left{
+    border-left: 1px solid;
+    border-color: white;
+}
+.border_right{
+    border-right: 1px solid;
+    border-color: grey;
+}
+.header{
+   background-color: #000000;
+   padding: 20px 10px;
+  
+}
+.height{
+    height: 800px;    
+}
+.middle{
+    background-color: #738598;
+}
+.bg_color{
+    background-color: #ffc039;
+}
+.text-decoration{
+    text-decoration: none;
+}
+.usha{
+   background-color:#ed1c24;
+   color: white;
+   font-size: 40px;
+   font-style: bold;
+   border-radius: 5px 5px 5px 5px;
+   padding: 0px 10px;
+}
+.usha2{
+   background-color:#ed1c24;
+   color: white;
+   font-size: 12px;
+   font-style: bold;
+   border-radius: 5px 5px 5px 5px;
+   padding: 0px 10px; 
+}
+.padding_top1{
+    padding-top: 20px;
+}
+.padding_top{
+    padding-top: 20px;
+}
+.padding1{
+    padding: 10px 0px;
+}
+.padding2{
+    padding: 0px 10px 0px 10px;
+}
+.facebook{
+    background-color: #375691;
+    padding: 3px 3px 3px 3px;    
+}
+.twitter{
+    background-color: white; 
+    padding: 3px 3px 3px 3px; 
+}
+.instagram{
+    background-color: #e83e8c;
+    padding: 3px 3px 3px 3px;   
+}
+.usha1{
+    background-color:#ed1c24; 
+}
+.color{
+    color: white;
+}
+
+.num{
+    background-color: white;
+}
+.font_size{
+    font-size: 20px;
+}
+.font_size1{
+    font-size: 40px;
+}
+.font_size2{
+    font-size: 25px;
+}
+.font_size3{
+    font-size: 100px;
+}
+.font_size4{
+    font-size: 12px;
+}
+.font_size5{
+    font-size: 10px;
+}
+.padding_right{
+    padding-right: 22px;
+}
+.position{
+    position: relative;
+}
+.position1{
+    position: absolute;
+     top: 1700px;
+    left: 80px;
+}
+.position2{
+    position: absolute;
+     top: 2650px;
+     right: 150px;
+}
+.position3{
+    position: absolute;
+     top: 3800px;
+    left: 80px;
+}
+.position4{
+    position: absolute;
+     top: 4500px;
+     right: 50px;
+}
+.position5{
+    position: absolute;
+     top: 5600px;
+     right: 40px;
+}
+.font_weight{
+    font-weight: bold;
+}
+.padding4{
+    padding: 20px 0px 40px 0px;
+}
+.object{
+    object-fit: cover;
+    height: 1000px;
+}
+.bg_color6{
+    background-color: #000000;
+}
+ul li{
+    list-style-type: none ;
+}
+.border_radius{
+    border-radius: 10px 10px 10px 10px;
+}
+.bg_color5{
+    background-color: #375691;
+}
+.padding3{
+    padding: 10px 10px 10px 10px;
+}
+.border_radius1{
+    border-radius: 5px 5px 5px 5px;
+}
+.bg_color7{
+    background-color:grey;
+}
+.bg_color7:hover{
+    background-color: blue;
+}
+.padding5{
+    padding: 5px 10px 5px 10px;
+}
+.padding6{
+    padding: 25px 0px 15px 0px;
+}
+li:hover{
+    border-bottom: 1px solid #ccc;
+}
+.padding_btm{
+    padding-bottom: 30px;
+}
+.border_btm{
+    border-bottom: 1px solid #ccc;
+}
+.box{
+    border: 1px solid #ccc;
+    width: 65%;
+}
+.width100{
+    width: 100%;
+}
+.padding_left{
+    padding-left: 30px;
+}
+.padding_left1{
+    padding-left: 10px;
+}
+.padding_left2{
+    padding-left: 25px;
+}
+.padding_top2{
+    padding-top:10px;
+}
+.padding_right2{
+    padding-right: 5px;
+}
+.padding_top3{
+    padding-top: 20px;
+}
+.padding_top4{
+    padding-top: 100px;
+}
+.bg_color8{
+    background-color: white;
+}
+.bg_color8:hover{
+    background-color: blue;
+}
+.padding7{
+    padding: 5px 10px;
+}
+.height1{
+    height: 150px;
+}
+.padding_left3{
+    padding-left: 180px;
+}
+.padding_left4{
+    padding-left: 160px;
+}
+.padding_left5{
+    padding-left: 70px;
+}
+.padding_top4{
+    padding-top: 50px;
+}
+.width10{
+    width: 10%;
+}
+.border_left1{
+    border-left: 2px solid #ccc;
+}
+.padding8{
+    padding: 10px 5px;
+}
+.padding_left6{
+    padding-left: 200px;
+}
+.border_left2{
+    border-left:100px ;
+}
+.padding_left6{
+    padding-left: 60px;
+}
+.padding_left7{
+    padding-left: 10px;
+}
+.height2{
+    height: 60px;
+}
+.width45{
+    width: 45%;
+}
+.border_top{
+    border-top: 1px solid #ccc;
+}
+.color2{
+    color: grey;
+}
